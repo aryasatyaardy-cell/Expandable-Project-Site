@@ -36,6 +36,8 @@ Just follow this format:
 `<a href="www.yourlink.com">What you want the web to display</a>`
 
 ## Project Structure
+Make sure to have this structure or the codes won't work, you can download this repo or the `Personal Web.zip` (it's the same inside)
+
 ```
 Personal-Web-Old/
 │
@@ -151,11 +153,30 @@ In `about.html` in this particular code
 
 You can change the description just like the one I told you before, `<h1>` for heading `<h2>` for descriptions, add more `<h2>` to start a new line, same thing goes for changing the picture
 
+## Free Web Hosting
+Now to get it online!
+
+I personally preffer netlify, so follow this steps!
+1. Go to Netlify
+2. Sign up or log in using your GitHub/other account such as google
+3. From your dashboard, find Add new project or Add new site
+4. Select Deploy manually
+5. Drag and drop your entire website folder into the deployment area
+6. Make sure you upload the main project folder containing index.html, Main.css, Assets/, and your other HTML files
+7. Wait for Netlify to finish uploading and deploying your website
+8. Netlify will generate a public website link, usually ending in .netlify.app
+
+That's it! Your website is now accessible online
+
+Re-do this steps whenever you update the codes
+
 ## Other FYIs
 This website uses a few external services:
 1. Google Fonts – Loads the Space Mono typeface.
 2. Sketchfab – Displays interactive 3D models through embedded iframes.
 3. Google Drive – Hosts some external project documentation.
+
+This website only made for laptop and PCs, so it's not a responsve website
 
 and obviously you need an internet connection for these external resources to load
 

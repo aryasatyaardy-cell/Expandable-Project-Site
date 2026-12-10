@@ -111,6 +111,9 @@ In line 53 `<div class="Text">`, you can change the title to your own title by r
 
 Troughout line 54 - 59 `<div class="Text">`, you can add descriptions similiar with changing the title, by changing the text in between `<h2> </h2>`. If you want to add new line, just add new `<h2> </h2>` bellow your previous one
 
+**Hyperlink**
+Of course this section is just a summary, you can direct users to hyperlink outside this web by editing line 61 `<a href="Project1.html">Learn More</a>`, change the `Project1.html` to your own link, and change the text between `<a> </a>` to change what the button says on the website
+
 > **To summarize**
 > 1. Open index.html.
 > 2. Find an existing project section.
@@ -119,5 +122,4 @@ Troughout line 54 - 59 `<div class="Text">`, you can add descriptions similiar w
 > 5. Change the project number, title, description, image, and link.
 > 6. Add the corresponding image to the Assets/ folder.
 
-**Hyperlink**
-Of course this section is just a summary, you can direct users to hyperlink outside this web by editing line 61 `<a href="Project1.html">Learn More</a>`, change the `Project1.html` to your own link, and change the text between `<a> </a>` to change what the button says on the website
+Note: You can always make a new website for individual project like what I did with `Project1.html` and `Project2.html` but you can just add your complete project info as a pdf file into your google drive, set it to public, and copy the share link and put that in the hyperlink section

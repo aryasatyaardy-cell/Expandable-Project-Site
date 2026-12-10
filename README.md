@@ -133,12 +133,10 @@ This website uses a few external services:
 and obviously you need an internet connection for these external resources to load
 
 ## Author
-Asta (Aryasatya)
-<br></br>
+Asta (2026)
+
 GitHub: @aryasatyaardy-cell
 
 Instagram: @asta_does_stuff
-
-Email: aryasatyaardy@gmail.com
 
 Built and maintained by Asta.

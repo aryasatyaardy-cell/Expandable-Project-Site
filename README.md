@@ -56,29 +56,39 @@ Personal-Web-Old/
 ```
 
 ## Adding Your Project!
-This is what I'm talking about, so the main project that you can copy paste is located in `index.html` , for this example, I'm using line 41-67 (unintendedpun)
+This is what I'm talking about, so the main project that you can copy paste is located in `index.html` , for this example, I'm using line 41-67 (unintended pun)
 ```
-<div class="Project3">
-        <div class="Project3Heading">
-            <h1>Project #001</h1>
-        </div>
+41  <div class="Project3">
+42      <div class="Project3Heading">
+43          <h1>Project #001</h1>
+44      </div>
+45
+46      <div class="Project3Body">
+47
+48          <div class="img">
+49              <img src="Assets/Project1.png" alt="Pewter Casting Project">
+50          </div>
+51
+52          <div class="Text">
+53              <h1>Pewter Casting Project</h1>
+54              <h2>For this project, I created a pewter casting of a necklace.</h2>
+55              <h2>I designed the necklace using CAD software
+56                  and then created a mold for the casting process. The final product was a beautiful and unique piece
+57                  of jewelry that I was proud to create.</h2>
+58              <h2>This is my first engineering project where I applied my knowledge of materials and manufacturing
+59                  processes with computer aided design process</h2>
+60              <div class="MoreButton">
+61                  <a href="Project1.html">Learn More</a>
+62              </div>
+63
+64          </div>
+65
+66      </div>
+67  </div>
+```
 
-        <div class="Project3Body">
-            <div class="img">
-                <img src="Assets/Project1.png" alt="Pewter Casting Project">
-            </div>
-            <div class="Text">
-                <h1>Pewter Casting Project</h1>
-                <h2>For this project, I created a pewter casting of a necklace.</h2>
-                <h2>I designed the necklace using CAD software
-                    and then created a mold for the casting process. The final product was a beautiful and unique piece
-                    of jewelry that I was proud to create.</h2>
-                <h2>This is my first engineering project where I applied my knowledge of materials and manufacturing
-                    processes with computer aided design process</h2>
-                <div class="MoreButton">
-                    <a href="Project1.html">Learn More</a>
-                </div>
-            </div>
-        </div>
-    </div>
-```
+**Project Layout**
+So there are two layout that I've made for you guys to use, first is ```<div class="Project3">``` that put the project image on the left and project description on the right. On the other hand, ```<div class="Project2">``` is the opposite arrangement
+
+**Project Number**
+Line 43 `<h1>Project #001</h1>`

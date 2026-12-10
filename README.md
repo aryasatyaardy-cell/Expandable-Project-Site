@@ -124,6 +124,33 @@ Of course this section is just a summary, you can direct users to hyperlink outs
 
 Note: You can always make a new website for individual project like what I did with `Project1.html` and `Project2.html` but you can just add your complete project info as a pdf file into your google drive, set it to public, and copy the share link and put that in the hyperlink section
 
+## About Me
+In `about.html` in this particular code
+
+```
+<div class="Text">
+                <h1>About Me</h1>
+                <h2>I’m Asta (also known as Arya), a 16 years old student and aspiring engineer interested in turning
+                    ideas into practical technology.</h2>
+                <h2>My interests span engineering design, robotics, embedded systems, and marine technology. I enjoy
+                    working across both hardware and software—from designing mechanical systems and building prototypes
+                    to programming microcontrollers and developing the systems that connect everything together.</h2>
+                <h2>Many of my projects start as questions: Could this be built differently? Could it be more efficient?
+                    Could technology make this problem easier to solve? I use experimentation, iteration, and
+                    problem-solving to turn those questions into working prototypes.</h2>
+                <h2>My current work includes projects involving IoT, robotics, sensors, embedded systems, and mechanical
+                    design. One of my main projects is Shadow Hunter, a quadruped robot designed to collect
+                    environmental data in disaster-affected areas while minimizing the need to expose human responders
+                    to potential hazards.</h2>
+                <h2>I’m particularly interested in engineering that has a real-world purpose, especially technology that
+                    can contribute to disaster response, sustainable development, and the exploration of Indonesia’s
+                    marine environment.</h2>
+                <h2>This website documents the projects I’ve built, the problems behind them, and what I’ve learned
+                    along the way.</h2>
+```
+
+You can change the description just like the one I told you before, `<h1>` for heading `<h2>` for descriptions, add more `<h2>` to start a new line, same thing goes for changing the picture
+
 ## Other FYIs
 This website uses a few external services:
 1. Google Fonts – Loads the Space Mono typeface.

@@ -123,3 +123,22 @@ Of course this section is just a summary, you can direct users to hyperlink outs
 > 6. Add the corresponding image to the Assets/ folder.
 
 Note: You can always make a new website for individual project like what I did with `Project1.html` and `Project2.html` but you can just add your complete project info as a pdf file into your google drive, set it to public, and copy the share link and put that in the hyperlink section
+
+## Other FYIs
+This website uses a few external services:
+1. Google Fonts – Loads the Space Mono typeface.
+2. Sketchfab – Displays interactive 3D models through embedded iframes.
+3. Google Drive – Hosts some external project documentation.
+
+and obviously you need an internet connection for these external resources to load
+
+## Author
+Asta (Aryasatya)
+<br></br>
+GitHub: @aryasatyaardy-cell
+
+Instagram: @asta_does_stuff
+
+Email: aryasatyaardy@gmail.com
+
+Built and maintained by Asta.

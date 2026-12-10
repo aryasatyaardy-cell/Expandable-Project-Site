@@ -92,18 +92,23 @@ What line 41 - 67 looks like
 
 
 **Project Layout**
+
 So there are two layout that I've made for you guys to use, first is ```<div class="Project3">``` that put the project image on the left and project description on the right. On the other hand, ```<div class="Project2">``` is the opposite arrangement
 
 **Project Number**
+
 In line 43 `<h1>Project #001</h1>` in `<div class="Project3Heading">`, you can change the project number
 
 **Project Image**
+
 In line 49 `<div class="img">`, you can change the pic by editing `<img src="Assets/Project1.png" alt="Pewter Casting Project">` and changing the `Assets/Project1.png` to your own image, make sure you have the actual picture located in your local folder first
 
 **Project Title**
+
 In line 53 `<div class="Text">`, you can change the title to your own title by replacing the text in between the `<h1> </h1>` of `<h1>Pewter Casting Project</h1>`
 
 **Project Description**
+
 Troughout line 54 - 59 `<div class="Text">`, you can add descriptions similiar with changing the title, by changing the text in between `<h2> </h2>`. If you want to add new line, just add new `<h2> </h2>` bellow your previous one
 
 **Hyperlink**
